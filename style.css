@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: gray;
+}
+.formulaire{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(1.9);
+    border-radius: 10px;
+}
+.resultat{
+    background-color: rgb(196, 190, 190);
+    display: flex;
+    justify-content: flex-end;
+}
+.calculatrice{
+    background-color: rgb(179, 159, 150);
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+}
+.button{
+    flex: 1;
+    padding: 20px;
+    gap: 10px;
+    font-size: 22px;
+}
+
+.button-gris{
+    border-radius: 60px;
+    background-color: gray;
+    
+    
+}
+.button-orange{
+    border-radius: 60px;
+    background-color: orange;
+   
+    
+}
+.button-noir{
+    border-radius: 60px;
+    background-color: rgb(66, 59, 59);
+
+    
+}
+.button-noir-bizarre{
+    border-radius: 60px;
+    background-color:rgb(66,59,59);
+    grid-column: span 2;
+    width: 50px;
+    
+}

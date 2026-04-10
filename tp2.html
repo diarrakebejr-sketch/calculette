@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculatrice</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="formulaire">
+        <form>
+            <div class="calculatrice">
+                <h1>calculatrice</h1>
+                </div>
+                <fieldset class="resultat">
+                    <div id="ecran">0</div>
+                </fieldset>
+                <div class="button">
+                    <button type="button" class="button-gris" onclick="effacer()">AC</button>
+                    <button type=button class="button-gris" onclick="ajouter('/')">/</button>
+                    <button class="button-gris" onclick="ajouter('+')">+</button>
+                    <button type="button" class="button-orange" onclick="ajouter('*')">*</button><br>
+                    <button type="button" class="button-noir" onclick="ajouter('7')">7</button>
+                    <button type="button" class="button-noir" onclick="ajouter('8')">8</button>
+                    <button type="button" class="button-noir" onclick="ajouter('9')">9</button>
+                    <button type="button" class="button-orange" onclick="ajouter('-')">-</button><br>
+                    <button type="button" class="button-noir" onclick="ajouter('4')">4</button>
+                    <button type="button" class="button-noir" onclick="ajouter('5')">5</button>
+                    <button type="button" class="button-noir" onclick="ajouter('6')">6</button>
+                    <button type="button" class="button-orange" onclick="ajouter('+')">+</button><br>
+                    <button type="button" class="button-noir" onclick ="ajouter('1')">1</button>
+                    <button type="button" class="button-noir" onclick="ajouter('2')">2</button>
+                    <button type="button" class="button-noir" onclick="ajouter('3')">3</button>
+                    <button type="button" class="button-orange" onclick="calculer()">=</button><br>
+                    <button type="button" class="button-noir-bizarre" onclick="calculer('0')">0</button>
+                    <button type="button" class="button-noir" onclick="calculer('.')">.</button>
+
+                </div>
+            </form>
+    </div>
+    <script src="java.js"></script>
+</body>
+</html>
